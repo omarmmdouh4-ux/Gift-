@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>هدية لأسماء 🎁</title>
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  background: linear-gradient(#f7faff, #ffffff);
+  margin: 0;
+  padding: 0;
+}
+.container {
+  margin-top: 80px;
+}
+input, button {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+button {
+  cursor: pointer;
+  background: #6fa8dc;
+  color: white;
+  border: none;
+}
+img {
+  width: 250px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="container" id="login">
+  <h2>مفاجأة لأسماء 🎀</h2>
+  <p>اكتبي الباسورد 👀</p>
+  <input type="password" id="pass" placeholder="الباسورد">
+  <br><br>
+  <button onclick="check()">دخول</button>
+  <p id="msg"></p>
+</div>
+
+<script>
+const password = "17/1";
+
+function check() {
+  const userPass = document.getElementById("pass").value;
+  if (userPass === password) {
+    document.body.innerHTML = `
+      <h1>أسماء 🤍</h1>
+      <img src="asmaa.jpg" alt="Asmaa">
+      <p style="margin-top:20px;font-size:18px;">
+        هدوءك جميل، ووجودك مريح 🤍<br>
+        دي حاجة بسيطة، بس من القلب<br>
+        أتمنى كل مرة تشوفيها تبتسمي 🙂
+      </p>
+    `;
+  } else {
+    document.getElementById("msg").innerText = "الباسورد غلط ❌";
+  }
+}
+</script>
+
+</body>
+</html>
